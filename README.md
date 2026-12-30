@@ -1,6 +1,6 @@
 # Used Car Price Prediction Using XGBoost Regression
 
-This project provides an end-to-end machine learning pipeline to predict the fair market value (selling price) of used cars in India based on the CarDekho dataset.
+This project provides an end-to-end machine learning pipeline to predict the fair market value (selling price) of used cars in India based on the CarDekho dataset .
 
 ## Project Structure
 All project components, including documentation, data analysis, feature engineering, modeling, and evaluation, are consolidated into a single Jupyter Notebook: `Used_Car_Price_Prediction.ipynb`.
